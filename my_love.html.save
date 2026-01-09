@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Love For You ❤️</title>
+<style>
+body {
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+h1 {
+    font-size: 48px;
+}
+p {
+    font-size: 22px;
+    max-width: 600px;
+    margin: auto;
+}
+.heart {
+    font-size: 60px;
+}
+</style>
+</head>
+
+<body>
+<div class="heart">❤️🌳❤️</div>
+<h1>My Love</h1>
+<p>
+My love for you grows like a tree —  
+deep roots, strong branches, and endless shade.  
+No matter where life takes us,  
+my heart will always find its way back to you.
+</p>
+<br>
+<p><b>— Yours, Always</b></p>
+</body>
+</html>
+xdg-open my_love.html
+
+
+
+
+/home/kali/
+clear
+
